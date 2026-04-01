@@ -38,7 +38,7 @@ const translations = {
     sectionTeam: "Team",
 
     // Form fields
-    fieldRevenue: "Annual Revenue",
+    fieldRevenue: " Revenue",
     fieldExpenses: "Operating Expenses",
     fieldCash: "Cash & Equivalents",
     fieldReceivables: "Receivables",
@@ -183,7 +183,7 @@ const translations = {
     sectionTeam: "Tim",
 
     // Form fields
-    fieldRevenue: "Godišnji prihod",
+    fieldRevenue: "Prihod",
     fieldExpenses: "Operativni troškovi",
     fieldCash: "Gotovina i ekvivalenti",
     fieldReceivables: "Potraživanja",
